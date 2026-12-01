@@ -1,7 +1,194 @@
 {
-  "generatedAt": "2026-11-30T15:49:07.337998Z",
-  "lastSuccessfulUpdateAt": "2026-11-30T15:49:07.337998Z",
+  "generatedAt": "2026-12-01T22:53:18.617116Z",
+  "lastSuccessfulUpdateAt": "2026-12-01T22:53:18.617116Z",
   "papers": [
+    {
+      "abstract": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent's Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models.",
+      "aiEnrichment": {
+        "status": "unavailable"
+      },
+      "arxivId": "2611.40798",
+      "authors": [
+        "Lian Fu",
+        "Fengbi Lan",
+        "Ruihan Yu",
+        "Kaipeng Zhang",
+        "Zhixiang Wang"
+      ],
+      "categories": [
+        "Unclassified"
+      ],
+      "communitySignals": [
+        {
+          "fixture": false,
+          "kind": "saves",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
+          "source": "Hugging Face Papers upvotes",
+          "value": 1
+        },
+        {
+          "fixture": false,
+          "kind": "discussions",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
+          "source": "Hugging Face Papers comments",
+          "value": 1
+        }
+      ],
+      "externalLinks": [
+        {
+          "kind": "paper",
+          "url": "https://huggingface.co/papers/2611.40798",
+          "verification": {
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
+            "source": "Hugging Face Papers",
+            "status": "verified"
+          }
+        },
+        {
+          "kind": "pdf",
+          "url": "https://arxiv.org/pdf/2611.40798",
+          "verification": {
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
+            "source": "Hugging Face Papers",
+            "status": "verified"
+          }
+        }
+      ],
+      "id": "paper-2611-40798",
+      "provenance": [
+        {
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
+          "source": "Hugging Face Papers",
+          "sourceRecordId": "2611.40798"
+        }
+      ],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "retrievalContexts": [
+        {
+          "historical": false,
+          "query": "self improving agent",
+          "queryGroup": "core-rsi",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
+          "source": "Hugging Face Papers"
+        }
+      ],
+      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+      "topicMatches": [
+        {
+          "confidence": "medium",
+          "evidence": [
+            {
+              "field": "abstract",
+              "term": "embodied AI"
+            }
+          ],
+          "group": "application-embodied",
+          "label": "Embodied AI",
+          "relevance": "application-research",
+          "topicId": "embodied-ai"
+        }
+      ],
+      "topics": [
+        "Embodied AI"
+      ],
+      "updatedAt": "2026-11-30T00:00:00Z"
+    },
+    {
+      "abstract": "Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks rely on fixed task sets or passive-video judges, which cannot generate new physics-verified tasks or reliably adapt them across incompatible model interfaces--where subtle setup or conversion errors can bias evaluation scores. Meanwhile, prior motion metrics discretize rollouts: action-chunk metrics require explicit action heads and matched control rates, whereas frame judges and 2D tracks cannot recover continuous action trajectories or separate path errors from timing errors. We present WorldOlympiad 2.0, pairing a self-evolving evaluation harness with Continuous Action Evaluation (CAE) on WorldOlympiad's three-track framework. Unlike policy agents that optimize task execution, our harness runs and safeguards the evaluation itself: it synthesizes physics-checked canonical references, adapts them to native rollout interfaces, scores the resulting rollouts, and evolves by turning diagnosed failures into regression-tested updates to its tools, skills, and persistent records under frozen scoring rules. CAE recovers continuous action trajectories directly from RGB videos without action heads or aligned frame rates to score speed-invariant path fidelity and time-aligned velocity-vector fidelity. We evaluate five models on 500 cases each from a pool of 1,100, for 2,500 rollouts in total. LingBot-VA leads the shared dual-arm set, whereas GR00T's simulator-executed rollouts score highly overall yet lowest on CAE--showing that visual ratings can mask severe trajectory errors. Newly collected real-robot demonstrations and rollout videos are included in the supplementary material.",
+      "aiEnrichment": {
+        "status": "unavailable"
+      },
+      "arxivId": "2611.41757",
+      "authors": [
+        "Chengzhi Wang",
+        "Yuke Zhao",
+        "Zanyang Huang",
+        "Zeyu Zhang",
+        "Shiyuan Zhang",
+        "Weijie Wang",
+        "Akide Liu",
+        "Jiasheng Tang",
+        "Yinghao Yu",
+        "Bohan Zhuang"
+      ],
+      "categories": [
+        "Unclassified"
+      ],
+      "communitySignals": [
+        {
+          "fixture": false,
+          "kind": "saves",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
+          "source": "Hugging Face Papers upvotes",
+          "value": 1
+        },
+        {
+          "fixture": false,
+          "kind": "discussions",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
+          "source": "Hugging Face Papers comments",
+          "value": 0
+        }
+      ],
+      "externalLinks": [
+        {
+          "kind": "paper",
+          "url": "https://huggingface.co/papers/2611.41757",
+          "verification": {
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
+            "source": "Hugging Face Papers",
+            "status": "verified"
+          }
+        },
+        {
+          "kind": "pdf",
+          "url": "https://arxiv.org/pdf/2611.41757",
+          "verification": {
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
+            "source": "Hugging Face Papers",
+            "status": "verified"
+          }
+        }
+      ],
+      "id": "paper-2611-41757",
+      "provenance": [
+        {
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
+          "source": "Hugging Face Papers",
+          "sourceRecordId": "2611.41757"
+        }
+      ],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "retrievalContexts": [
+        {
+          "historical": false,
+          "query": "embodied world model",
+          "queryGroup": "application-embodied",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
+          "source": "Hugging Face Papers"
+        }
+      ],
+      "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+      "topicMatches": [
+        {
+          "confidence": "high",
+          "evidence": [
+            {
+              "field": "title",
+              "term": "self-evolving agent"
+            }
+          ],
+          "group": "core-rsi",
+          "label": "AI Self-Evolution",
+          "relevance": "direct-rsi",
+          "topicId": "ai-self-evolution"
+        }
+      ],
+      "topics": [
+        "AI Self-Evolution"
+      ],
+      "updatedAt": "2026-11-30T00:00:00Z"
+    },
     {
       "abstract": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. To extend supervision, we introduce ImageAct, which uses scene geometry to convert still images into robot motion targets. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. Comprehensive analysis demonstrates the effectiveness of ImageAct and identifies key training and inference choices that contribute to strong VLA performance. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining.",
       "aiEnrichment": {
@@ -5822,14 +6009,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers upvotes",
           "value": 12
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 2
         }
@@ -5839,7 +6026,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2611.30287",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -5848,7 +6035,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.30287",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -5857,7 +6044,7 @@
       "id": "paper-2611-30287",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2611.30287"
         }
@@ -5868,7 +6055,7 @@
           "historical": false,
           "query": "self improving agent",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6136,7 +6323,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -6146,7 +6333,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2611.22299",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6155,7 +6342,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.22299",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6164,7 +6351,7 @@
       "id": "paper-2611-22299",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2611.22299"
         }
@@ -6175,7 +6362,7 @@
           "historical": false,
           "query": "self improving agent",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6517,7 +6704,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -6527,7 +6714,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2610.08691",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6536,7 +6723,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2610.08691",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6545,7 +6732,7 @@
       "id": "paper-2610-08691",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2610.08691"
         }
@@ -6556,7 +6743,7 @@
           "historical": false,
           "query": "AI for science",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6632,14 +6819,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers upvotes",
           "value": 1
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 1
         }
@@ -6649,7 +6836,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2610.03374",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6658,7 +6845,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2610.03374",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6667,7 +6854,7 @@
       "id": "paper-2610-03374",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2610.03374"
         }
@@ -6678,7 +6865,7 @@
           "historical": false,
           "query": "embodied world model",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6724,7 +6911,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -6734,7 +6921,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2609.32391",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6743,7 +6930,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2609.32391",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6752,7 +6939,7 @@
       "id": "paper-2609-32391",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2609.32391"
         }
@@ -6763,7 +6950,7 @@
           "historical": false,
           "query": "agent memory tool learning",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6830,7 +7017,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -6840,7 +7027,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2609.23184",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6849,7 +7036,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2609.23184",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6858,7 +7045,7 @@
       "id": "paper-2609-23184",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2609.23184"
         }
@@ -6869,7 +7056,7 @@
           "historical": false,
           "query": "embodied world model",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7017,14 +7204,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers upvotes",
           "value": 1
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7034,7 +7221,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2608.10357",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7043,7 +7230,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2608.10357",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7052,7 +7239,7 @@
       "id": "paper-2608-10357",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2608.10357"
         }
@@ -7063,7 +7250,7 @@
           "historical": false,
           "query": "agent memory tool learning",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7207,7 +7394,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7217,7 +7404,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2607.13220",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7226,7 +7413,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2607.13220",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7235,7 +7422,7 @@
       "id": "paper-2607-13220",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2607.13220"
         }
@@ -7246,7 +7433,7 @@
           "historical": false,
           "query": "AI for science",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7627,7 +7814,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7637,7 +7824,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2607.12254",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7646,7 +7833,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2607.12254",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7655,7 +7842,7 @@
       "id": "paper-2607-12254",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2607.12254"
         }
@@ -7666,7 +7853,7 @@
           "historical": false,
           "query": "self improving agent",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7730,14 +7917,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers upvotes",
           "value": 1
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7747,7 +7934,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2607.13083",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7756,7 +7943,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2607.13083",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7765,7 +7952,7 @@
       "id": "paper-2607-13083",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2607.13083"
         }
@@ -7776,7 +7963,7 @@
           "historical": false,
           "query": "self improving agent",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7843,7 +8030,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7853,7 +8040,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2604.26182",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7862,7 +8049,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2604.26182",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7871,7 +8058,7 @@
       "id": "paper-2604-26182",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2604.26182"
         }
@@ -7882,7 +8069,7 @@
           "historical": false,
           "query": "embodied world model",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -8023,7 +8210,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-11-30T15:49:07.337998Z",
+          "observedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -8033,7 +8220,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2603.28361",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -8042,7 +8229,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2603.28361",
           "verification": {
-            "checkedAt": "2026-11-30T15:49:07.337998Z",
+            "checkedAt": "2026-12-01T22:53:18.617116Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -8051,7 +8238,7 @@
       "id": "paper-2603-28361",
       "provenance": [
         {
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2603.28361"
         }
@@ -8062,7 +8249,7 @@
           "historical": false,
           "query": "AI for science",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-11-30T15:49:07.337998Z",
+          "retrievedAt": "2026-12-01T22:53:18.617116Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -8202,224 +8389,18 @@
         "Embodied AI"
       ],
       "updatedAt": "2026-05-24T13:33:45Z"
-    },
-    {
-      "abstract": "Reinforcement learning (RL) for large-scale Vision-Language-Action (VLA) models is severely bottlenecked by synchronization barriers and the high cost of environment data acquisition. To overcome these challenges, we propose AcceRL, a distributed asynchronous RL framework that physically isolates environment rollouts, model inference, and gradient updates. By eliminating the cascading long-tail idle bubbles inherent in synchronous systems, AcceRL maximizes hardware utilization and ensures scalable throughput. Furthermore, AcceRL features a modular design that supports the integration of diverse, plug-and-play world models into its distributed pipeline. Extensive experiments demonstrate that the base framework achieves highly competitive performance across all four LIBERO~\\cite{liu2023libero} task suites. Systematically, the asynchronous architecture delivers a $2.4\\times$ throughput speedup over leading synchronous baselines. Algorithmically, by leveraging a world model pre-trained on 1,000 offline trajectories, AcceRL achieves up to a $200\\times$ improvement in online sample efficiency on LIBERO-Spatial, establishing a robust framework that is both sample-efficient and time-efficient for embodied AI. Code is included in the supplementary material. Code is available at https://github.com/distanceLu/AcceRL.",
-      "aiEnrichment": {
-        "status": "unavailable"
-      },
-      "arxivId": "2603.18464v3",
-      "authors": [
-        "Chengxuan Lu",
-        "Shukuan Wang",
-        "Yanjie Li",
-        "Yingying Fang",
-        "Huoyan Wang",
-        "Tian Zhang",
-        "Wei Liu",
-        "Shiji Jin",
-        "Fuyuan Qian",
-        "Peiming Li",
-        "Chao Xu",
-        "Baigui Sun",
-        "Yang Liu"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "communitySignals": [],
-      "externalLinks": [
-        {
-          "kind": "paper",
-          "url": "https://arxiv.org/abs/2603.18464v3",
-          "verification": {
-            "checkedAt": "2026-10-13T07:31:35.745200Z",
-            "source": "arXiv",
-            "status": "verified"
-          }
-        },
-        {
-          "kind": "pdf",
-          "url": "https://arxiv.org/pdf/2603.18464v3",
-          "verification": {
-            "checkedAt": "2026-10-13T07:31:35.745200Z",
-            "source": "arXiv",
-            "status": "verified"
-          }
-        }
-      ],
-      "id": "paper-2603-18464",
-      "provenance": [
-        {
-          "retrievedAt": "2026-10-13T07:31:35.745200Z",
-          "source": "arXiv",
-          "sourceRecordId": "2603.18464v3"
-        }
-      ],
-      "publishedAt": "2026-03-19T03:50:45Z",
-      "retrievalContexts": [
-        {
-          "historical": true,
-          "query": "(all:\"AI for science\" OR all:\"automated scientific discovery\" OR all:\"embodied AI\" OR all:\"vision-language-action\" OR all:\"world model\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
-          "queryGroup": "research-applications-history",
-          "retrievedAt": "2026-10-13T07:31:35.745200Z",
-          "source": "arXiv"
-        }
-      ],
-      "title": "AcceRL: A Distributed Asynchronous Reinforcement Learning and World Model Framework for Vision-Language-Action Models",
-      "topicMatches": [
-        {
-          "confidence": "high",
-          "evidence": [
-            {
-              "field": "title",
-              "term": "vision-language-action"
-            },
-            {
-              "field": "title",
-              "term": "vision language action"
-            }
-          ],
-          "group": "application-embodied",
-          "label": "Vision-Language-Action Models",
-          "relevance": "application-research",
-          "topicId": "vision-language-action"
-        },
-        {
-          "confidence": "high",
-          "evidence": [
-            {
-              "field": "title",
-              "term": "world model"
-            }
-          ],
-          "group": "application-embodied",
-          "label": "World Models",
-          "relevance": "application-research",
-          "topicId": "world-models"
-        },
-        {
-          "confidence": "medium",
-          "evidence": [
-            {
-              "field": "abstract",
-              "term": "embodied AI"
-            }
-          ],
-          "group": "application-embodied",
-          "label": "Embodied AI",
-          "relevance": "application-research",
-          "topicId": "embodied-ai"
-        }
-      ],
-      "topics": [
-        "Vision-Language-Action Models",
-        "World Models",
-        "Embodied AI"
-      ],
-      "updatedAt": "2026-06-12T11:18:03Z"
-    },
-    {
-      "abstract": "Vision-Language-Action (VLA) models have demonstrated strong potential for predicting semantic actions in navigation tasks, demonstrating the ability to reason over complex linguistic instructions and visual contexts. However, they are fundamentally hindered by visual-reasoning hallucinations that lead to trajectory deviations. Addressing this issue has conventionally required training external critic modules or relying on complex uncertainty heuristics. In this work, we discover that monitoring a few attention heads within a frozen VLA model can accurately detect path deviations without incurring additional computational overhead. We refer to these heads, which inherently capture the spatiotemporal causality between historical visual sequences and linguistic instructions, as Navigation Heads. Using these heads, we propose an intuitive, training-free anomaly-detection framework that monitors their signals to detect hallucinations in real time. Surprisingly, among over a thousand attention heads, a combination of just three is sufficient to achieve a 44.6 % deviation detection rate with a low false-positive rate of 11.7 %. Furthermore, upon detecting a deviation, we bypass the heavy VLA model and trigger a lightweight Reinforcement Learning (RL) policy to safely execute a shortest-path rollback. By integrating this entire detection-to-recovery pipeline onto a physical robot, we demonstrate its practical robustness. All source code will be publicly available.",
-      "aiEnrichment": {
-        "status": "unavailable"
-      },
-      "arxivId": "2603.13782v1",
-      "authors": [
-        "Jaehwan Jeong",
-        "Evelyn Zhu",
-        "Jinying Lin",
-        "Emmanuel Jaimes",
-        "Tuan-Anh Vu",
-        "Jungseock Joo",
-        "Sangpil Kim",
-        "M. Khalid Jawed"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "communitySignals": [],
-      "externalLinks": [
-        {
-          "kind": "paper",
-          "url": "https://arxiv.org/abs/2603.13782v1",
-          "verification": {
-            "checkedAt": "2026-10-13T07:31:35.745200Z",
-            "source": "arXiv",
-            "status": "verified"
-          }
-        },
-        {
-          "kind": "pdf",
-          "url": "https://arxiv.org/pdf/2603.13782v1",
-          "verification": {
-            "checkedAt": "2026-10-13T07:31:35.745200Z",
-            "source": "arXiv",
-            "status": "verified"
-          }
-        }
-      ],
-      "id": "paper-2603-13782",
-      "provenance": [
-        {
-          "retrievedAt": "2026-10-13T07:31:35.745200Z",
-          "source": "arXiv",
-          "sourceRecordId": "2603.13782v1"
-        }
-      ],
-      "publishedAt": "2026-03-14T06:26:11Z",
-      "retrievalContexts": [
-        {
-          "historical": true,
-          "query": "(all:\"AI for science\" OR all:\"automated scientific discovery\" OR all:\"embodied AI\" OR all:\"vision-language-action\" OR all:\"world model\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
-          "queryGroup": "research-applications-history",
-          "retrievedAt": "2026-10-13T07:31:35.745200Z",
-          "source": "arXiv"
-        }
-      ],
-      "title": "Your Vision-Language-Action Model Already Has Attention Heads For Path Deviation Detection",
-      "topicMatches": [
-        {
-          "confidence": "high",
-          "evidence": [
-            {
-              "field": "title",
-              "term": "vision-language-action"
-            },
-            {
-              "field": "title",
-              "term": "vision language action"
-            },
-            {
-              "field": "abstract",
-              "term": "VLA model"
-            }
-          ],
-          "group": "application-embodied",
-          "label": "Vision-Language-Action Models",
-          "relevance": "application-research",
-          "topicId": "vision-language-action"
-        }
-      ],
-      "topics": [
-        "Vision-Language-Action Models"
-      ],
-      "updatedAt": "2026-03-14T06:26:11Z"
     }
   ],
   "schemaVersion": 1,
   "sources": [
     {
       "id": "arxiv",
-      "lastSuccessfulUpdateAt": "2026-11-30T15:49:07.337998Z",
-      "rawRecordCount": 88,
-      "recordCount": 86,
-      "status": "ok"
+      "recordCount": 0,
+      "status": "unavailable"
     },
     {
       "id": "huggingface",
-      "lastSuccessfulUpdateAt": "2026-11-30T15:49:07.337998Z",
+      "lastSuccessfulUpdateAt": "2026-12-01T22:53:18.617116Z",
       "rawRecordCount": 36,
       "recordCount": 36,
       "status": "ok"
@@ -8428,16 +8409,16 @@
   "statistics": {
     "classification": {
       "adjacent-exploration": 10,
-      "application-research": 32,
-      "direct-rsi": 32,
+      "application-research": 31,
+      "direct-rsi": 33,
       "enabling-systems": 22,
-      "ineligibleRejected": 18
+      "ineligibleRejected": 7
     },
     "duplicatesMerged": 0,
     "eligibleBeforeLimit": 113,
-    "inputRecords": 122,
+    "inputRecords": 36,
     "publishedPapers": 96,
-    "rawSourceRecords": 124
+    "rawSourceRecords": 36
   },
   "taxonomyVersion": 1
 }
