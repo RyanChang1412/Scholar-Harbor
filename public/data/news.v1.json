@@ -1,15 +1,39 @@
 {
-  "generatedAt": "2026-12-03T04:03:12.152809Z",
-  "lastSuccessfulUpdateAt": "2026-12-03T04:03:12.152809Z",
+  "generatedAt": "2026-12-04T05:24:29.905870Z",
+  "lastSuccessfulUpdateAt": "2026-12-04T05:24:29.905870Z",
   "news": [
     {
       "category": "Research and engineering",
-      "description": "Official post from Hugging Face Blog: Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "headline": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "id": "news-b63be8ae138dbd99f726",
-      "originalUrl": "https://huggingface.co/blog/allenai/molmoweb2",
-      "publishedAt": "2026-12-02T15:59:23Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "description": "Official post from Hugging Face Blog: Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "headline": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "id": "news-5eca8860eaebf67e9975",
+      "originalUrl": "https://huggingface.co/blog/qwen4",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
+      "source": "Hugging Face Blog",
+      "sourceId": "hugging-face-blog",
+      "topics": []
+    },
+    {
+      "category": "Research and engineering",
+      "description": "Official post from Hugging Face Blog: Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "headline": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "id": "news-c86dc9c84cf7f4909bc1",
+      "originalUrl": "https://huggingface.co/blog/allenai/molmo3",
+      "publishedAt": "2026-12-03T15:55:32Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
+      "source": "Hugging Face Blog",
+      "sourceId": "hugging-face-blog",
+      "topics": []
+    },
+    {
+      "category": "Research and engineering",
+      "description": "Official post from Hugging Face Blog: VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "headline": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "id": "news-cbe7fe7c43bf2c4248c7",
+      "originalUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "publishedAt": "2026-12-03T05:01:31Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -21,7 +45,7 @@
       "id": "news-8d911eb36001a8ea18e1",
       "originalUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "publishedAt": "2026-12-02T15:06:47Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -33,7 +57,7 @@
       "id": "news-8fe571ad384ef01f083e",
       "originalUrl": "https://huggingface.co/blog/voice-code-bench",
       "publishedAt": "2026-12-02T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -45,7 +69,7 @@
       "id": "news-6db05721e08a1754ac4b",
       "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
       "publishedAt": "2026-12-01T18:27:20Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "vLLM Releases",
       "sourceId": "vllm-releases",
       "topics": []
@@ -57,7 +81,7 @@
       "id": "news-167cc122864d48b1c744",
       "originalUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
       "publishedAt": "2026-12-01T15:50:26Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -69,7 +93,7 @@
       "id": "news-10d2162787d225ebcdd5",
       "originalUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "publishedAt": "2026-11-30T22:15:02Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -81,7 +105,7 @@
       "id": "news-d8ce1ccdf4ac4fcbf88f",
       "originalUrl": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "publishedAt": "2026-11-30T15:10:01Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -93,7 +117,7 @@
       "id": "news-08fba4038b5b168c1126",
       "originalUrl": "https://huggingface.co/blog/nvidia/autofa",
       "publishedAt": "2026-11-30T13:56:10Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -105,7 +129,19 @@
       "id": "news-6852b0c2f6764cdd54ca",
       "originalUrl": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "publishedAt": "2026-11-30T11:16:32Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
+      "source": "Hugging Face Blog",
+      "sourceId": "hugging-face-blog",
+      "topics": []
+    },
+    {
+      "category": "Research and engineering",
+      "description": "Official post from Hugging Face Blog: Evaluating agents entirely on the Hub",
+      "headline": "Evaluating agents entirely on the Hub",
+      "id": "news-edaed740a369273314dc",
+      "originalUrl": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -117,7 +153,7 @@
       "id": "news-c2bd7953104652e48b06",
       "originalUrl": "https://huggingface.co/blog/video-trainium3",
       "publishedAt": "2026-11-27T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -129,7 +165,7 @@
       "id": "news-a734da9d3a1d876054f8",
       "originalUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "publishedAt": "2026-11-26T11:37:17Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -141,7 +177,7 @@
       "id": "news-819f2bb8e324e5e7f3ab",
       "originalUrl": "https://huggingface.co/blog/training-swarms",
       "publishedAt": "2026-11-26T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -153,7 +189,7 @@
       "id": "news-df3be113c8aed13fbadf",
       "originalUrl": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "publishedAt": "2026-11-25T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -165,7 +201,7 @@
       "id": "news-ae836c648768a52366a0",
       "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
       "publishedAt": "2026-11-24T06:01:41Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "vLLM Releases",
       "sourceId": "vllm-releases",
       "topics": []
@@ -177,7 +213,7 @@
       "id": "news-00d52199bef25f9eda98",
       "originalUrl": "https://huggingface.co/blog/agentic-evals",
       "publishedAt": "2026-11-23T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -189,7 +225,7 @@
       "id": "news-824c03b970f1dc58cad6",
       "originalUrl": "https://huggingface.co/blog/inkling2mini",
       "publishedAt": "2026-11-20T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -201,7 +237,7 @@
       "id": "news-701a571706ec6c00de8b",
       "originalUrl": "https://huggingface.co/blog/harness-adapters-at-scale",
       "publishedAt": "2026-11-20T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -213,7 +249,7 @@
       "id": "news-c876496118766282bf93",
       "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
       "publishedAt": "2026-11-18T21:02:33Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "vLLM Releases",
       "sourceId": "vllm-releases",
       "topics": []
@@ -225,7 +261,7 @@
       "id": "news-f0b81ce3c14612880642",
       "originalUrl": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
       "publishedAt": "2026-11-18T19:54:56Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -237,7 +273,7 @@
       "id": "news-e55c8f2df06c07ffc92b",
       "originalUrl": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
       "publishedAt": "2026-11-18T18:53:43Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -249,7 +285,7 @@
       "id": "news-ec56b5eff9affb1c339e",
       "originalUrl": "https://huggingface.co/blog/moe-expert-streaming",
       "publishedAt": "2026-11-18T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -261,7 +297,7 @@
       "id": "news-5b89a2db7f60ae9099b7",
       "originalUrl": "https://huggingface.co/blog/rumble-2-flash",
       "publishedAt": "2026-11-18T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -273,7 +309,7 @@
       "id": "news-8ec21efa2c62273428cb",
       "originalUrl": "https://huggingface.co/blog/openrouter",
       "publishedAt": "2026-11-16T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -285,7 +321,7 @@
       "id": "news-3aea742a475a7fa8c082",
       "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc4",
       "publishedAt": "2026-11-14T10:15:55Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "vLLM Releases",
       "sourceId": "vllm-releases",
       "topics": []
@@ -297,7 +333,7 @@
       "id": "news-a9838c3aa51b7e9223fa",
       "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc3",
       "publishedAt": "2026-11-13T22:52:29Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "vLLM Releases",
       "sourceId": "vllm-releases",
       "topics": []
@@ -309,7 +345,7 @@
       "id": "news-84ec87286cb35a64f463",
       "originalUrl": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
       "publishedAt": "2026-11-12T19:07:35Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -321,7 +357,7 @@
       "id": "news-e303c0d1aac8c0b88b55",
       "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc2",
       "publishedAt": "2026-11-12T06:21:02Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "vLLM Releases",
       "sourceId": "vllm-releases",
       "topics": []
@@ -333,7 +369,7 @@
       "id": "news-cbda9238a3684b28e47a",
       "originalUrl": "https://huggingface.co/blog/3d-lora-finetuning",
       "publishedAt": "2026-11-12T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -345,7 +381,7 @@
       "id": "news-a96fee1314f5d929f433",
       "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc1",
       "publishedAt": "2026-11-11T19:37:13Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "vLLM Releases",
       "sourceId": "vllm-releases",
       "topics": []
@@ -357,7 +393,7 @@
       "id": "news-19b4fcb1faac9c9bdbcc",
       "originalUrl": "https://huggingface.co/blog/qvac/botpsy",
       "publishedAt": "2026-11-11T05:01:16Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -369,7 +405,7 @@
       "id": "news-11568aa8dfcf9a3c0750",
       "originalUrl": "https://huggingface.co/blog/token-pooling",
       "publishedAt": "2026-11-11T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -381,7 +417,7 @@
       "id": "news-cb93d68b445c05b0e3dc",
       "originalUrl": "https://huggingface.co/blog/hub-gcp-marketplace",
       "publishedAt": "2026-11-10T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -393,7 +429,7 @@
       "id": "news-5f3963726dbe36e6ccf9",
       "originalUrl": "https://huggingface.co/blog/decision",
       "publishedAt": "2026-11-10T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -405,7 +441,7 @@
       "id": "news-55d059b88c6c576a2f3d",
       "originalUrl": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
       "publishedAt": "2026-11-09T12:34:29Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "Hugging Face Blog",
       "sourceId": "hugging-face-blog",
       "topics": []
@@ -417,45 +453,9 @@
       "id": "news-3007fcee676fa59fcd87",
       "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc0",
       "publishedAt": "2026-11-08T18:38:57Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "vLLM Releases",
       "sourceId": "vllm-releases",
-      "topics": []
-    },
-    {
-      "category": "Research and engineering",
-      "description": "Official post from Hugging Face Blog: Egyptian and Nigerian English join the Open ASR Leaderboard",
-      "headline": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-      "id": "news-13e4c95dcbaa6d34090e",
-      "originalUrl": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-      "publishedAt": "2026-11-06T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
-      "source": "Hugging Face Blog",
-      "sourceId": "hugging-face-blog",
-      "topics": []
-    },
-    {
-      "category": "Research and engineering",
-      "description": "Official post from Hugging Face Blog: A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-      "headline": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-      "id": "news-c65c7708e93995ca4541",
-      "originalUrl": "https://huggingface.co/blog/phonon-tts",
-      "publishedAt": "2026-11-05T00:00:00Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
-      "source": "Hugging Face Blog",
-      "sourceId": "hugging-face-blog",
-      "topics": []
-    },
-    {
-      "category": "Research and engineering",
-      "description": "Official post from Hugging Face Blog: Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-      "headline": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-      "id": "news-32d4e91d243ef07f0795",
-      "originalUrl": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-      "publishedAt": "2026-11-04T17:50:10Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
-      "source": "Hugging Face Blog",
-      "sourceId": "hugging-face-blog",
       "topics": []
     },
     {
@@ -465,7 +465,7 @@
       "id": "news-854a452f65cee3d5c102",
       "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0",
       "publishedAt": "2026-11-01T09:21:10Z",
-      "retrievedAt": "2026-12-03T04:03:12.152809Z",
+      "retrievedAt": "2026-12-04T05:24:29.905870Z",
       "source": "vLLM Releases",
       "sourceId": "vllm-releases",
       "topics": []
@@ -475,13 +475,13 @@
   "sources": [
     {
       "id": "hugging-face-blog",
-      "lastSuccessfulUpdateAt": "2026-12-03T04:03:12.152809Z",
+      "lastSuccessfulUpdateAt": "2026-12-04T05:24:29.905870Z",
       "recordCount": 30,
       "status": "ok"
     },
     {
       "id": "vllm-releases",
-      "lastSuccessfulUpdateAt": "2026-12-03T04:03:12.152809Z",
+      "lastSuccessfulUpdateAt": "2026-12-04T05:24:29.905870Z",
       "recordCount": 10,
       "status": "ok"
     }
