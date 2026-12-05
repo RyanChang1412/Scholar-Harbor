@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T05:23:00.931222Z",
-  "lastSuccessfulUpdateAt": "2026-12-04T05:23:00.931222Z",
+  "generatedAt": "2026-12-05T13:30:50.339316Z",
+  "lastSuccessfulUpdateAt": "2026-12-05T13:30:50.339316Z",
   "papers": [
     {
       "abstract": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry",
@@ -22,7 +22,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06312v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -31,7 +31,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06312v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -40,7 +40,7 @@
       "id": "paper-2612-06312",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06312v1"
         }
@@ -51,14 +51,14 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         },
         {
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -118,7 +118,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06308v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -127,7 +127,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06308v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -136,7 +136,7 @@
       "id": "paper-2612-06308",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06308v1"
         }
@@ -147,7 +147,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -198,7 +198,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06289v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -207,7 +207,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06289v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -216,7 +216,7 @@
       "id": "paper-2612-06289",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06289v1"
         }
@@ -227,7 +227,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -277,7 +277,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06276v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -286,7 +286,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06276v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -295,7 +295,7 @@
       "id": "paper-2612-06276",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06276v1"
         }
@@ -306,14 +306,14 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         },
         {
           "historical": false,
           "query": "(all:\"agent memory\" OR all:\"tool learning\" OR all:\"long-horizon reasoning\" OR all:\"automated evaluation\" OR all:\"adaptive compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -357,7 +357,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06237v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -366,7 +366,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06237v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -375,7 +375,7 @@
       "id": "paper-2612-06237",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06237v1"
         }
@@ -386,7 +386,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -430,7 +430,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06227v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -439,7 +439,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06227v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -448,7 +448,7 @@
       "id": "paper-2612-06227",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06227v1"
         }
@@ -459,7 +459,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -512,7 +512,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06185v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -521,7 +521,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06185v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -530,7 +530,7 @@
       "id": "paper-2612-06185",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06185v1"
         }
@@ -541,7 +541,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -586,7 +586,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06167v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -595,7 +595,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06167v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -604,7 +604,7 @@
       "id": "paper-2612-06167",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06167v1"
         }
@@ -615,7 +615,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -685,7 +685,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06157v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -694,7 +694,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06157v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -703,7 +703,7 @@
       "id": "paper-2612-06157",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06157v1"
         }
@@ -714,7 +714,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -767,7 +767,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06134v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -776,7 +776,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06134v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -785,7 +785,7 @@
       "id": "paper-2612-06134",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06134v1"
         }
@@ -796,7 +796,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -855,7 +855,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06133v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -864,7 +864,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06133v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -873,7 +873,7 @@
       "id": "paper-2612-06133",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06133v1"
         }
@@ -884,7 +884,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -939,7 +939,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06067v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -948,7 +948,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06067v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -957,7 +957,7 @@
       "id": "paper-2612-06067",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06067v1"
         }
@@ -968,7 +968,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1021,7 +1021,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.06007v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1030,7 +1030,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.06007v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1039,7 +1039,7 @@
       "id": "paper-2612-06007",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.06007v1"
         }
@@ -1050,7 +1050,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1127,7 +1127,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05986v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1136,7 +1136,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05986v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1145,7 +1145,7 @@
       "id": "paper-2612-05986",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05986v1"
         }
@@ -1156,14 +1156,14 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         },
         {
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1222,7 +1222,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05971v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1231,7 +1231,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05971v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1240,7 +1240,7 @@
       "id": "paper-2612-05971",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05971v1"
         }
@@ -1251,7 +1251,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1300,7 +1300,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05956v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1309,7 +1309,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05956v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1318,7 +1318,7 @@
       "id": "paper-2612-05956",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05956v1"
         }
@@ -1329,7 +1329,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1375,7 +1375,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05952v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1384,7 +1384,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05952v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1393,7 +1393,7 @@
       "id": "paper-2612-05952",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05952v1"
         }
@@ -1404,7 +1404,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1440,12 +1440,12 @@
       },
       "arxivId": "2612.05921v1",
       "authors": [
-        "DongHua Jiang",
-        "YuQing Yang",
-        "YangJia Hu",
+        "Donghua Jiang",
+        "Yuqing Yang",
+        "Yangjia Hu",
         "Wei Liu",
         "Kai Liu",
-        "JianChen Zhu"
+        "Jianchen Zhu"
       ],
       "categories": [
         "cs.DC"
@@ -1455,7 +1455,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05921v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1464,7 +1464,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05921v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1473,7 +1473,7 @@
       "id": "paper-2612-05921",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05921v1"
         }
@@ -1484,7 +1484,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1554,7 +1554,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05885v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1563,7 +1563,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05885v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1572,7 +1572,7 @@
       "id": "paper-2612-05885",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05885v1"
         }
@@ -1583,7 +1583,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1635,7 +1635,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05877v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1644,7 +1644,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05877v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1653,7 +1653,7 @@
       "id": "paper-2612-05877",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05877v1"
         }
@@ -1664,7 +1664,7 @@
           "historical": false,
           "query": "(all:\"agent memory\" OR all:\"tool learning\" OR all:\"long-horizon reasoning\" OR all:\"automated evaluation\" OR all:\"adaptive compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1730,7 +1730,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05836v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1739,7 +1739,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05836v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1748,7 +1748,7 @@
       "id": "paper-2612-05836",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05836v1"
         }
@@ -1759,7 +1759,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1813,7 +1813,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05815v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1822,7 +1822,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05815v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1831,7 +1831,7 @@
       "id": "paper-2612-05815",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05815v1"
         }
@@ -1842,14 +1842,14 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         },
         {
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1920,7 +1920,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05803v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1929,7 +1929,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05803v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -1938,7 +1938,7 @@
       "id": "paper-2612-05803",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05803v1"
         }
@@ -1949,7 +1949,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -1994,7 +1994,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05789v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2003,7 +2003,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05789v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2012,7 +2012,7 @@
       "id": "paper-2612-05789",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05789v1"
         }
@@ -2023,7 +2023,7 @@
           "historical": false,
           "query": "(all:\"embodied AI\" OR all:\"robot learning\" OR all:\"vision-language-action\" OR all:\"world model\" OR all:\"sim-to-real\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2072,7 +2072,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05672v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2081,7 +2081,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05672v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2090,7 +2090,7 @@
       "id": "paper-2612-05672",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05672v1"
         }
@@ -2101,7 +2101,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2152,7 +2152,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05648v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2161,7 +2161,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05648v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2170,7 +2170,7 @@
       "id": "paper-2612-05648",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05648v1"
         }
@@ -2181,7 +2181,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2236,7 +2236,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05645v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2245,7 +2245,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05645v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2254,7 +2254,7 @@
       "id": "paper-2612-05645",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05645v1"
         }
@@ -2265,7 +2265,7 @@
           "historical": false,
           "query": "(all:\"agent memory\" OR all:\"tool learning\" OR all:\"long-horizon reasoning\" OR all:\"automated evaluation\" OR all:\"adaptive compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2320,7 +2320,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05589v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2329,7 +2329,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05589v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2338,7 +2338,7 @@
       "id": "paper-2612-05589",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05589v1"
         }
@@ -2349,7 +2349,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2394,7 +2394,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05516v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2403,7 +2403,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05516v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2412,7 +2412,7 @@
       "id": "paper-2612-05516",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05516v1"
         }
@@ -2423,7 +2423,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2503,7 +2503,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05507v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2512,7 +2512,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05507v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2521,7 +2521,7 @@
       "id": "paper-2612-05507",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05507v1"
         }
@@ -2532,7 +2532,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2579,7 +2579,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05488v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2588,7 +2588,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05488v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2597,7 +2597,7 @@
       "id": "paper-2612-05488",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05488v1"
         }
@@ -2608,7 +2608,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2657,7 +2657,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05443v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2666,7 +2666,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05443v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2675,7 +2675,7 @@
       "id": "paper-2612-05443",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05443v1"
         }
@@ -2686,7 +2686,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2731,7 +2731,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05420v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2740,7 +2740,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05420v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2749,7 +2749,7 @@
       "id": "paper-2612-05420",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05420v1"
         }
@@ -2760,7 +2760,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2804,7 +2804,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05370v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2813,7 +2813,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05370v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2822,7 +2822,7 @@
       "id": "paper-2612-05370",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05370v1"
         }
@@ -2833,7 +2833,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2892,7 +2892,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05322v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2901,7 +2901,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05322v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2910,7 +2910,7 @@
       "id": "paper-2612-05322",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05322v1"
         }
@@ -2921,7 +2921,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -2973,7 +2973,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05252v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2982,7 +2982,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05252v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -2991,7 +2991,7 @@
       "id": "paper-2612-05252",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05252v1"
         }
@@ -3002,7 +3002,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3050,7 +3050,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05248v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3059,7 +3059,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05248v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3068,7 +3068,7 @@
       "id": "paper-2612-05248",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05248v1"
         }
@@ -3079,7 +3079,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3125,7 +3125,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05233v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3134,7 +3134,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05233v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3143,7 +3143,7 @@
       "id": "paper-2612-05233",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05233v1"
         }
@@ -3154,7 +3154,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3201,7 +3201,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05210v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3210,7 +3210,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05210v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3219,7 +3219,7 @@
       "id": "paper-2612-05210",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05210v1"
         }
@@ -3230,7 +3230,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3275,7 +3275,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05204v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3284,7 +3284,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05204v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3293,7 +3293,7 @@
       "id": "paper-2612-05204",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05204v1"
         }
@@ -3304,7 +3304,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3350,7 +3350,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05200v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3359,7 +3359,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05200v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3368,7 +3368,7 @@
       "id": "paper-2612-05200",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05200v1"
         }
@@ -3379,7 +3379,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3429,7 +3429,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05185v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3438,7 +3438,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05185v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3447,7 +3447,7 @@
       "id": "paper-2612-05185",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05185v1"
         }
@@ -3458,7 +3458,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3503,7 +3503,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05184v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3512,7 +3512,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05184v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3521,7 +3521,7 @@
       "id": "paper-2612-05184",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05184v1"
         }
@@ -3532,7 +3532,7 @@
           "historical": false,
           "query": "(all:\"agent memory\" OR all:\"tool learning\" OR all:\"long-horizon reasoning\" OR all:\"automated evaluation\" OR all:\"adaptive compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3583,7 +3583,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05145v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3592,7 +3592,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05145v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3601,7 +3601,7 @@
       "id": "paper-2612-05145",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05145v1"
         }
@@ -3612,7 +3612,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3657,7 +3657,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05106v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3666,7 +3666,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05106v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3675,7 +3675,7 @@
       "id": "paper-2612-05106",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05106v1"
         }
@@ -3686,7 +3686,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3730,7 +3730,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.05048v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3739,7 +3739,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.05048v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3748,7 +3748,7 @@
       "id": "paper-2612-05048",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.05048v1"
         }
@@ -3759,7 +3759,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3808,7 +3808,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.04978v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3817,7 +3817,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.04978v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3826,7 +3826,7 @@
       "id": "paper-2612-04978",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.04978v1"
         }
@@ -3837,7 +3837,7 @@
           "historical": false,
           "query": "(all:\"agent memory\" OR all:\"tool learning\" OR all:\"long-horizon reasoning\" OR all:\"automated evaluation\" OR all:\"adaptive compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3883,7 +3883,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.04959v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3892,7 +3892,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.04959v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3901,7 +3901,7 @@
       "id": "paper-2612-04959",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.04959v1"
         }
@@ -3912,7 +3912,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -3962,7 +3962,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.04928v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3971,7 +3971,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.04928v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -3980,7 +3980,7 @@
       "id": "paper-2612-04928",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.04928v1"
         }
@@ -3991,7 +3991,7 @@
           "historical": false,
           "query": "(all:\"efficient training\" OR all:\"distributed training\" OR all:\"LLM serving\" OR all:\"KV cache\" OR all:\"speculative decoding\" OR all:\"test-time compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4039,7 +4039,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.04849v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4048,7 +4048,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.04849v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4057,7 +4057,7 @@
       "id": "paper-2612-04849",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.04849v1"
         }
@@ -4068,7 +4068,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4110,7 +4110,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.04831v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4119,7 +4119,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.04831v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4128,7 +4128,7 @@
       "id": "paper-2612-04831",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.04831v1"
         }
@@ -4139,7 +4139,7 @@
           "historical": false,
           "query": "(all:\"agent memory\" OR all:\"tool learning\" OR all:\"long-horizon reasoning\" OR all:\"automated evaluation\" OR all:\"adaptive compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4181,7 +4181,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.04596v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4190,7 +4190,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.04596v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4199,7 +4199,7 @@
       "id": "paper-2612-04596",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.04596v1"
         }
@@ -4210,7 +4210,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4272,7 +4272,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.04593v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4281,7 +4281,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.04593v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4290,7 +4290,7 @@
       "id": "paper-2612-04593",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.04593v1"
         }
@@ -4301,7 +4301,7 @@
           "historical": false,
           "query": "(all:\"AI for science\" OR all:\"automated scientific discovery\" OR all:\"scientific research agent\" OR all:\"self-driving laboratory\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4343,7 +4343,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.04545v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4352,7 +4352,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.04545v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4361,7 +4361,7 @@
       "id": "paper-2612-04545",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.04545v1"
         }
@@ -4372,7 +4372,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4421,7 +4421,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.04178v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4430,7 +4430,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.04178v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4439,7 +4439,7 @@
       "id": "paper-2612-04178",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.04178v1"
         }
@@ -4450,7 +4450,7 @@
           "historical": false,
           "query": "(all:\"AI for science\" OR all:\"automated scientific discovery\" OR all:\"scientific research agent\" OR all:\"self-driving laboratory\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4502,7 +4502,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.04162v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4511,7 +4511,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.04162v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4520,7 +4520,7 @@
       "id": "paper-2612-04162",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.04162v1"
         }
@@ -4531,7 +4531,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4595,7 +4595,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.03722v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4604,7 +4604,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.03722v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4613,7 +4613,7 @@
       "id": "paper-2612-03722",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.03722v1"
         }
@@ -4624,7 +4624,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4673,7 +4673,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.03686v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4682,7 +4682,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.03686v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4691,7 +4691,7 @@
       "id": "paper-2612-03686",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.03686v1"
         }
@@ -4702,7 +4702,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4755,7 +4755,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.03543v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4764,7 +4764,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.03543v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4773,7 +4773,7 @@
       "id": "paper-2612-03543",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.03543v1"
         }
@@ -4784,7 +4784,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4846,7 +4846,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.03260v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4855,7 +4855,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.03260v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4864,7 +4864,7 @@
       "id": "paper-2612-03260",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.03260v1"
         }
@@ -4875,7 +4875,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -4923,7 +4923,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.03206v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4932,7 +4932,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.03206v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -4941,7 +4941,7 @@
       "id": "paper-2612-03206",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.03206v1"
         }
@@ -4952,7 +4952,7 @@
           "historical": false,
           "query": "(all:\"agent memory\" OR all:\"tool learning\" OR all:\"long-horizon reasoning\" OR all:\"automated evaluation\" OR all:\"adaptive compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -5008,7 +5008,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.03165v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5017,7 +5017,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.03165v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5026,7 +5026,7 @@
       "id": "paper-2612-03165",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.03165v1"
         }
@@ -5037,7 +5037,7 @@
           "historical": false,
           "query": "(all:\"recursive self-improvement\" OR all:\"self-improving agent\" OR all:\"AI self-evolution\" OR all:\"continual learning\" OR all:\"meta-learning\" OR all:\"self-play\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -5097,7 +5097,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2612.02012v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5106,7 +5106,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2612.02012v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5115,7 +5115,7 @@
       "id": "paper-2612-02012",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2612.02012v1"
         }
@@ -5126,7 +5126,7 @@
           "historical": false,
           "query": "(all:\"agent memory\" OR all:\"tool learning\" OR all:\"long-horizon reasoning\" OR all:\"automated evaluation\" OR all:\"adaptive compute\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -5175,14 +5175,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers upvotes",
           "value": 9
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 3
         }
@@ -5192,7 +5192,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2611.40798",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -5201,7 +5201,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.40798",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -5210,7 +5210,7 @@
       "id": "paper-2611-40798",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2611.40798"
         }
@@ -5221,7 +5221,7 @@
           "historical": false,
           "query": "self improving agent",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -5271,14 +5271,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers upvotes",
           "value": 12
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 2
         }
@@ -5288,7 +5288,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2611.41757",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -5297,7 +5297,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.41757",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -5306,7 +5306,7 @@
       "id": "paper-2611-41757",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2611.41757"
         }
@@ -5317,7 +5317,7 @@
           "historical": false,
           "query": "embodied world model",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -5361,7 +5361,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2611.34581v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5370,7 +5370,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.34581v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5379,7 +5379,7 @@
       "id": "paper-2611-34581",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2611.34581v1"
         }
@@ -5390,7 +5390,7 @@
           "historical": false,
           "query": "(all:\"AI for science\" OR all:\"automated scientific discovery\" OR all:\"scientific research agent\" OR all:\"self-driving laboratory\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -5442,14 +5442,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers upvotes",
           "value": 12
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 2
         }
@@ -5459,7 +5459,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2611.30287",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -5468,7 +5468,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.30287",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -5477,7 +5477,7 @@
       "id": "paper-2611-30287",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2611.30287"
         }
@@ -5488,7 +5488,7 @@
           "historical": false,
           "query": "self improving agent",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -5536,7 +5536,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2611.28295v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5545,7 +5545,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.28295v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5554,7 +5554,7 @@
       "id": "paper-2611-28295",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2611.28295v1"
         }
@@ -5565,7 +5565,7 @@
           "historical": false,
           "query": "(all:\"AI for science\" OR all:\"automated scientific discovery\" OR all:\"scientific research agent\" OR all:\"self-driving laboratory\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -5608,7 +5608,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2611.25492v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5617,7 +5617,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.25492v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5626,7 +5626,7 @@
       "id": "paper-2611-25492",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2611.25492v1"
         }
@@ -5637,7 +5637,7 @@
           "historical": false,
           "query": "(all:\"AI for science\" OR all:\"automated scientific discovery\" OR all:\"scientific research agent\" OR all:\"self-driving laboratory\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -5685,7 +5685,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2611.25214v2",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5694,7 +5694,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.25214v2",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5703,7 +5703,7 @@
       "id": "paper-2611-25214",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2611.25214v2"
         }
@@ -5714,7 +5714,7 @@
           "historical": false,
           "query": "(all:\"AI for science\" OR all:\"automated scientific discovery\" OR all:\"scientific research agent\" OR all:\"self-driving laboratory\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -5756,7 +5756,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -5766,7 +5766,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2611.22299",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -5775,7 +5775,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.22299",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -5784,7 +5784,7 @@
       "id": "paper-2611-22299",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2611.22299"
         }
@@ -5795,7 +5795,7 @@
           "historical": false,
           "query": "self improving agent",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -5846,7 +5846,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2611.21847v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5855,7 +5855,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.21847v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5864,7 +5864,7 @@
       "id": "paper-2611-21847",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2611.21847v1"
         }
@@ -5875,7 +5875,7 @@
           "historical": false,
           "query": "(all:\"AI for science\" OR all:\"automated scientific discovery\" OR all:\"scientific research agent\" OR all:\"self-driving laboratory\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -5927,7 +5927,7 @@
           "kind": "paper",
           "url": "https://arxiv.org/abs/2611.17462v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5936,7 +5936,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2611.17462v1",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "arXiv",
             "status": "verified"
           }
@@ -5945,7 +5945,7 @@
       "id": "paper-2611-17462",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv",
           "sourceRecordId": "2611.17462v1"
         }
@@ -5956,7 +5956,7 @@
           "historical": false,
           "query": "(all:\"AI for science\" OR all:\"automated scientific discovery\" OR all:\"scientific research agent\" OR all:\"self-driving laboratory\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.DC OR cat:cs.PF OR cat:cs.CV OR cat:cs.CL OR cat:cs.CR OR cat:stat.ML)",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "arXiv"
         }
       ],
@@ -6019,7 +6019,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -6029,7 +6029,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2610.08691",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6038,7 +6038,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2610.08691",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6047,7 +6047,7 @@
       "id": "paper-2610-08691",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2610.08691"
         }
@@ -6058,7 +6058,7 @@
           "historical": false,
           "query": "AI for science",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6134,14 +6134,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers upvotes",
           "value": 1
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 1
         }
@@ -6151,7 +6151,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2610.03374",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6160,7 +6160,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2610.03374",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6169,7 +6169,7 @@
       "id": "paper-2610-03374",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2610.03374"
         }
@@ -6180,7 +6180,7 @@
           "historical": false,
           "query": "embodied world model",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6226,7 +6226,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -6236,7 +6236,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2609.32391",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6245,7 +6245,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2609.32391",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6254,7 +6254,7 @@
       "id": "paper-2609-32391",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2609.32391"
         }
@@ -6265,7 +6265,7 @@
           "historical": false,
           "query": "agent memory tool learning",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6332,7 +6332,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -6342,7 +6342,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2609.23184",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6351,7 +6351,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2609.23184",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6360,7 +6360,7 @@
       "id": "paper-2609-23184",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2609.23184"
         }
@@ -6371,7 +6371,7 @@
           "historical": false,
           "query": "embodied world model",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6519,14 +6519,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers upvotes",
           "value": 1
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -6536,7 +6536,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2608.10357",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6545,7 +6545,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2608.10357",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6554,7 +6554,7 @@
       "id": "paper-2608-10357",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2608.10357"
         }
@@ -6565,7 +6565,7 @@
           "historical": false,
           "query": "agent memory tool learning",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6709,7 +6709,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -6719,7 +6719,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2607.13220",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6728,7 +6728,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2607.13220",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6737,7 +6737,7 @@
       "id": "paper-2607-13220",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2607.13220"
         }
@@ -6748,7 +6748,7 @@
           "historical": false,
           "query": "AI for science",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -6961,7 +6961,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -6971,7 +6971,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2607.12254",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6980,7 +6980,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2607.12254",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -6989,7 +6989,7 @@
       "id": "paper-2607-12254",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2607.12254"
         }
@@ -7000,7 +7000,7 @@
           "historical": false,
           "query": "self improving agent",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7064,14 +7064,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers upvotes",
           "value": 1
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7081,7 +7081,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2607.13083",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7090,7 +7090,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2607.13083",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7099,7 +7099,7 @@
       "id": "paper-2607-13083",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2607.13083"
         }
@@ -7110,7 +7110,7 @@
           "historical": false,
           "query": "self improving agent",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7177,7 +7177,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7187,7 +7187,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2604.26182",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7196,7 +7196,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2604.26182",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7205,7 +7205,7 @@
       "id": "paper-2604-26182",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2604.26182"
         }
@@ -7216,7 +7216,7 @@
           "historical": false,
           "query": "embodied world model",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7357,7 +7357,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7367,7 +7367,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2603.28361",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7376,7 +7376,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2603.28361",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7385,7 +7385,7 @@
       "id": "paper-2603-28361",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2603.28361"
         }
@@ -7396,7 +7396,7 @@
           "historical": false,
           "query": "AI for science",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7563,7 +7563,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7573,7 +7573,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2602.03793",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7582,7 +7582,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2602.03793",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7591,7 +7591,7 @@
       "id": "paper-2602-03793",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2602.03793"
         }
@@ -7602,7 +7602,7 @@
           "historical": false,
           "query": "embodied world model",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7647,14 +7647,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers upvotes",
           "value": 3
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 1
         }
@@ -7664,7 +7664,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2601.22438",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7673,7 +7673,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2601.22438",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7682,7 +7682,7 @@
       "id": "paper-2601-22438",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2601.22438"
         }
@@ -7693,7 +7693,7 @@
           "historical": false,
           "query": "language model serving",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7776,7 +7776,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7786,7 +7786,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2601.04137",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7795,7 +7795,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2601.04137",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7804,7 +7804,7 @@
       "id": "paper-2601-04137",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2601.04137"
         }
@@ -7815,7 +7815,7 @@
           "historical": false,
           "query": "embodied world model",
           "queryGroup": "application-embodied",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7890,14 +7890,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers upvotes",
           "value": 2
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -7907,7 +7907,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2601.01885",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7916,7 +7916,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2601.01885",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -7925,7 +7925,7 @@
       "id": "paper-2601-01885",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2601.01885"
         }
@@ -7936,7 +7936,7 @@
           "historical": false,
           "query": "agent memory tool learning",
           "queryGroup": "open-exploration",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -7989,14 +7989,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers upvotes",
           "value": 42
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 4
         }
@@ -8006,7 +8006,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2512.17102",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -8015,7 +8015,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2512.17102",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -8024,7 +8024,7 @@
       "id": "paper-2512-17102",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2512.17102"
         }
@@ -8035,7 +8035,7 @@
           "historical": false,
           "query": "self improving agent",
           "queryGroup": "core-rsi",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -8115,14 +8115,14 @@
         {
           "fixture": false,
           "kind": "saves",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers upvotes",
           "value": 34
         },
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 2
         }
@@ -8132,7 +8132,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2508.14111",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -8141,7 +8141,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2508.14111",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -8150,7 +8150,7 @@
       "id": "paper-2508-14111",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2508.14111"
         }
@@ -8161,7 +8161,7 @@
           "historical": false,
           "query": "AI for science",
           "queryGroup": "application-ai4s",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -8239,7 +8239,7 @@
         {
           "fixture": false,
           "kind": "discussions",
-          "observedAt": "2026-12-04T05:23:00.931222Z",
+          "observedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers comments",
           "value": 0
         }
@@ -8249,7 +8249,7 @@
           "kind": "paper",
           "url": "https://huggingface.co/papers/2501.12689",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -8258,7 +8258,7 @@
           "kind": "pdf",
           "url": "https://arxiv.org/pdf/2501.12689",
           "verification": {
-            "checkedAt": "2026-12-04T05:23:00.931222Z",
+            "checkedAt": "2026-12-05T13:30:50.339316Z",
             "source": "Hugging Face Papers",
             "status": "verified"
           }
@@ -8267,7 +8267,7 @@
       "id": "paper-2501-12689",
       "provenance": [
         {
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers",
           "sourceRecordId": "2501.12689"
         }
@@ -8278,7 +8278,7 @@
           "historical": false,
           "query": "language model serving",
           "queryGroup": "enabling-systems",
-          "retrievedAt": "2026-12-04T05:23:00.931222Z",
+          "retrievedAt": "2026-12-05T13:30:50.339316Z",
           "source": "Hugging Face Papers"
         }
       ],
@@ -8316,14 +8316,14 @@
   "sources": [
     {
       "id": "arxiv",
-      "lastSuccessfulUpdateAt": "2026-12-04T05:23:00.931222Z",
+      "lastSuccessfulUpdateAt": "2026-12-05T13:30:50.339316Z",
       "rawRecordCount": 88,
       "recordCount": 84,
       "status": "ok"
     },
     {
       "id": "huggingface",
-      "lastSuccessfulUpdateAt": "2026-12-04T05:23:00.931222Z",
+      "lastSuccessfulUpdateAt": "2026-12-05T13:30:50.339316Z",
       "rawRecordCount": 36,
       "recordCount": 36,
       "status": "ok"
