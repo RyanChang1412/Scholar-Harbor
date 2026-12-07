@@ -26,13 +26,18 @@
         },
         {
           "paperId": "paper-2611-40798",
-          "signalLabel": "9 saves · 3 discussions",
+          "signalLabel": "10 saves · 3 discussions",
           "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly"
         },
         {
           "paperId": "paper-2601-22438",
           "signalLabel": "3 saves · 1 discussions",
           "title": "Towards Resiliency in Large Language Model Serving with KevlarFlow"
+        },
+        {
+          "paperId": "paper-2409-18695",
+          "signalLabel": "2 saves · 0 discussions",
+          "title": "KALE-LM: Unleash The Power Of AI For Science Via Knowledge And Logic\n  Enhanced Large Model"
         },
         {
           "paperId": "paper-2601-01885",
@@ -45,18 +50,13 @@
           "title": "EVEWorld: Physical Evolution Supervision for Embodied World Models"
         },
         {
-          "paperId": "paper-2607-13083",
+          "paperId": "paper-2501-11847",
           "signalLabel": "1 saves · 0 discussions",
-          "title": "Phantom Guardrails: When Self-Improving Agent Harnesses Fix Failures That Never Happened"
-        },
-        {
-          "paperId": "paper-2608-10357",
-          "signalLabel": "1 saves · 0 discussions",
-          "title": "Efficient Reinforcement Learning for Long-Horizon Tool-Use Agentic Tasks"
+          "title": "A Survey on Memory-Efficient Large-Scale Model Training in AI for\n  Science"
         }
       ],
       "kind": "cached-summary",
-      "retrievedAt": "2026-12-05T13:30:50.339316Z",
+      "retrievedAt": "2026-12-07T15:47:51.257044Z",
       "source": "Hugging Face Papers",
       "title": "Hugging Face Papers snapshot",
       "url": "https://huggingface.co/papers/trending"
@@ -78,6 +78,6 @@
       "url": "https://lmarena.ai/leaderboard"
     }
   ],
-  "generatedAt": "2026-12-05T13:32:23.278690Z",
+  "generatedAt": "2026-12-07T15:49:15.340310Z",
   "schemaVersion": 1
 }
