@@ -35,11 +35,6 @@
           "title": "Towards Resiliency in Large Language Model Serving with KevlarFlow"
         },
         {
-          "paperId": "paper-2409-18695",
-          "signalLabel": "2 saves · 0 discussions",
-          "title": "KALE-LM: Unleash The Power Of AI For Science Via Knowledge And Logic\n  Enhanced Large Model"
-        },
-        {
           "paperId": "paper-2601-01885",
           "signalLabel": "2 saves · 0 discussions",
           "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents"
@@ -50,13 +45,18 @@
           "title": "EVEWorld: Physical Evolution Supervision for Embodied World Models"
         },
         {
-          "paperId": "paper-2501-11847",
+          "paperId": "paper-2607-13083",
           "signalLabel": "1 saves · 0 discussions",
-          "title": "A Survey on Memory-Efficient Large-Scale Model Training in AI for\n  Science"
+          "title": "Phantom Guardrails: When Self-Improving Agent Harnesses Fix Failures That Never Happened"
+        },
+        {
+          "paperId": "paper-2608-10357",
+          "signalLabel": "1 saves · 0 discussions",
+          "title": "Efficient Reinforcement Learning for Long-Horizon Tool-Use Agentic Tasks"
         }
       ],
       "kind": "cached-summary",
-      "retrievedAt": "2026-12-07T15:47:51.257044Z",
+      "retrievedAt": "2026-12-08T15:42:30.175391Z",
       "source": "Hugging Face Papers",
       "title": "Hugging Face Papers snapshot",
       "url": "https://huggingface.co/papers/trending"
@@ -78,6 +78,6 @@
       "url": "https://lmarena.ai/leaderboard"
     }
   ],
-  "generatedAt": "2026-12-07T15:49:15.340310Z",
+  "generatedAt": "2026-12-08T15:44:35.226435Z",
   "schemaVersion": 1
 }
