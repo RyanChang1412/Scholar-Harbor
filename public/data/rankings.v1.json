@@ -56,7 +56,7 @@
         }
       ],
       "kind": "cached-summary",
-      "retrievedAt": "2026-12-08T15:42:30.175391Z",
+      "retrievedAt": "2026-12-09T18:05:13.407066Z",
       "source": "Hugging Face Papers",
       "title": "Hugging Face Papers snapshot",
       "url": "https://huggingface.co/papers/trending"
@@ -78,6 +78,6 @@
       "url": "https://lmarena.ai/leaderboard"
     }
   ],
-  "generatedAt": "2026-12-08T15:44:35.226435Z",
+  "generatedAt": "2026-12-09T18:06:49.689749Z",
   "schemaVersion": 1
 }
