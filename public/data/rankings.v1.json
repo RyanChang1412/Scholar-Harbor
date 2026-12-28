@@ -11,12 +11,12 @@
         },
         {
           "paperId": "paper-2611-41757",
-          "signalLabel": "12 saves · 2 discussions",
+          "signalLabel": "13 saves · 2 discussions",
           "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation"
         },
         {
           "paperId": "paper-2611-40798",
-          "signalLabel": "10 saves · 3 discussions",
+          "signalLabel": "11 saves · 3 discussions",
           "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly"
         },
         {
@@ -56,7 +56,7 @@
         }
       ],
       "kind": "cached-summary",
-      "retrievedAt": "2026-12-25T11:40:05.023974Z",
+      "retrievedAt": "2026-12-28T13:27:37.076076Z",
       "source": "Hugging Face Papers",
       "title": "Hugging Face Papers snapshot",
       "url": "https://huggingface.co/papers/trending"
@@ -78,6 +78,6 @@
       "url": "https://lmarena.ai/leaderboard"
     }
   ],
-  "generatedAt": "2026-12-25T11:41:29.360599Z",
+  "generatedAt": "2026-12-28T13:28:50.670930Z",
   "schemaVersion": 1
 }
